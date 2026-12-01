@@ -10,6 +10,8 @@ Página pública con las políticas de privacidad de todas las apps de MoonDevs.
 | App | Español | Inglés |
 |---|---|---|
 | Midas Budget | `/midas/` | `/midas/en.html` |
+| Clio: Recuerdos | `/clio/` | `/clio/en.html` |
+| Herakles | `/herakles/` | `/herakles/en.html` |
 
 ## Cómo agregar la política de otra app
 1. Crear una carpeta con el nombre corto de la app (ej. `herakles/`, `clio/`).
