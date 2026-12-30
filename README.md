@@ -12,6 +12,7 @@ Página pública con las políticas de privacidad de todas las apps de MoonDevs.
 | Midas Budget | `/midas/` | `/midas/en.html` |
 | Clio: Recuerdos | `/clio/` | `/clio/en.html` |
 | Herakles | `/herakles/` | `/herakles/en.html` |
+| Argos | `/argos/` | `/argos/en.html` |
 | Frigg | `/frigg/` | `/frigg/en.html` |
 
 ## Cómo agregar la política de otra app
