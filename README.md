@@ -14,6 +14,7 @@ Página pública con las políticas de privacidad de todas las apps de MoonDevs.
 | Herakles | `/herakles/` | `/herakles/en.html` |
 | Argos | `/argos/` | `/argos/en.html` |
 | Frigg | `/frigg/` | `/frigg/en.html` |
+| Proteo | `/proteo/` | `/proteo/en.html` |
 
 ## Cómo agregar la política de otra app
 1. Crear una carpeta con el nombre corto de la app (ej. `herakles/`, `clio/`).
